@@ -16,7 +16,14 @@ const fmt = (d: Date) =>
 const toc = headings.filter((h) => h.depth === 2);
 ---
 
-<BaseLayout title={project.data.title} description={project.data.summary}>
+<BaseLayout
+  title={project.data.title}
+  description={project.data.summary}
+  image={project.data.cover?.src}
+  imageAlt={project.data.cover?.alt}
+  imageWidth={project.data.cover?.width}
+  imageHeight={project.data.cover?.height}
+>
   <div class="wrap stack">
     <p class="eyebrow"><a href="/projects/">Projects</a></p>
 

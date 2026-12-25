@@ -6,6 +6,11 @@ updated: 2026-08-24
 tech: ['React', 'Vite', 'Tailwind CSS', 'SheetJS', 'jsPDF', 'Cloudflare Workers']
 repo: 'https://github.com/connerglover/greenway-label-printer'
 demo: 'https://labels.connerglover.com'
+cover:
+  src: '/images/projects/greenway-label-printer/label-printer.png'
+  alt: 'The label printer after a report is loaded: a reviewed patient table with names, record numbers and dates of birth, beside a live label preview (shown with invented sample patients)'
+  width: 1600
+  height: 1000
 featured: true
 draft: false
 ---

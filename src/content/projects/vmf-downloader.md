@@ -6,7 +6,7 @@ updated: 2025-07-25
 tech: ['JavaScript', 'Chrome Extension', 'Manifest V3']
 repo: 'https://github.com/connerglover/vmf-downloader'
 demo: 'https://chromewebstore.google.com/detail/fjhmfdcjnhmeaaieoilemehgdgppfhci'
-featured: true
+featured: false
 draft: false
 ---
 

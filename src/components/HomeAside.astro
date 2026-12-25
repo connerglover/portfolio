@@ -63,6 +63,18 @@ const elsewhere = [
 <style>
   .aside { padding-block: 3rem 1rem; }
 
+  /* Below the split breakpoint this column is a header stacked above the
+     content, not a sticky rail. The section links (About / Projects /
+     Coursework) only repeat the headings that follow immediately below, so on a
+     phone they were a second menu pushing the actual content far down the page.
+     Hide them there and tighten the top padding; the links-out menu and social
+     row stay. */
+  @media (max-width: 61.999rem) {
+    .aside { padding-block: 2.25rem 0.5rem; }
+    .sections { display: none; }
+    .elsewhere { margin-top: 1.75rem; }
+  }
+
   @media (min-width: 62rem) {
     .aside {
       position: sticky;

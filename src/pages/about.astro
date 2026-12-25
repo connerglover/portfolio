@@ -12,15 +12,41 @@ import { apExams, courseLevelKey, gpa, terms } from '../data/academics';
   <div class="wrap stack">
     <section class="prose">
       <h1>About me</h1>
-      <!--
-        TODO(conner): this is still close to what the Google Site said in
-        freshman year. The grade level is updated to match the transcript, but
-        the rest is two years old — rewrite it when you get a chance.
-      -->
       <p>
-        I&rsquo;m a junior at Carmel Catholic High School, working through the
-        Project Lead The Way engineering sequence. If there&rsquo;s anything I can do
-        for you, please reach out.
+        I&rsquo;m Conner Glover, a junior at Carmel Catholic High School, working
+        through the Project Lead The Way engineering sequence.
+      </p>
+      <p>
+        I started programming to fix something that annoyed me. Speedruns
+        submitted from video have to be retimed by hand, and doing that with a
+        stopwatch is slow and easy to get wrong &mdash; so in 2023 I built a tool to
+        do it properly. That was <a href="/projects/pytime/">PyTime</a>, and then
+        <a href="/projects/crt/">CRT</a>, which speedrun moderators now use to
+        verify runs. Most of what I&rsquo;ve built since has started the same way, from
+        a real problem someone actually had: a medical office was hand-typing
+        patient labels off a daily report, so I
+        <a href="/projects/greenway-label-printer/">wrote a browser tool</a> that
+        turns the export into a print-ready sheet without any patient data
+        leaving the computer.
+      </p>
+      <p>
+        Lately I&rsquo;ve been pulled into how calculators work at the lowest level.
+        TI&rsquo;s newest graphing calculator shipped with no emulator and almost no
+        public documentation, so I set out to change that: I reverse-engineered
+        its boot process and <a href="/projects/ti84evo-emu/">wrote an emulator</a>
+        for it in Rust, built <a href="/projects/micro-cas/">a computer algebra
+        system</a> that runs on the device, and found a way to
+        <a href="/projects/evo-jailbreak/">run native code</a> on it from an
+        ordinary Python program. I lean on AI coding agents to move fast on the
+        bigger ones, but the direction, the hardware testing, and the calls about
+        what counts as proof are mine.
+      </p>
+      <p>
+        I&rsquo;m strongest in math and the hands-on side of engineering, and most of
+        my own time goes to low-level systems &mdash; emulators, language runtimes,
+        the parts of a machine most people never have to think about. If there&rsquo;s
+        anything I can do for you, or you just want to talk about any of this,
+        <a href={`mailto:${site.email}`}>reach out</a>.
       </p>
     </section>
 
@@ -172,6 +198,17 @@ import { apExams, courseLevelKey, gpa, terms } from '../data/academics';
     font-weight: 450;
     color: var(--text);
     min-width: 15rem;
+  }
+
+  /* On a phone the 15rem course column forced the grade columns off the right
+     edge, so Sem 2 was hidden behind a scroll. Let the course name wrap and
+     tighten the padding instead, so all four columns fit without scrolling. */
+  @media (max-width: 34rem) {
+    table { font-size: var(--fs-caption); }
+    th, td { padding: 0.55rem 0.55rem; }
+    tbody th { min-width: 0; }
+    .g { width: 2.9rem; }
+    .lvl { font-size: var(--fs-chip); }
   }
   tbody th a { color: var(--text); border-bottom-color: color-mix(in srgb, var(--accent) 30%, transparent); }
   tbody th a:hover { color: var(--accent-bright); }

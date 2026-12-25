@@ -10,7 +10,7 @@ decks:
     title: '2.2.4 Design Tool: Logic Converter'
 ---
 
-The Logic Converter is a virtual Multisim instrument, not a physical component. It connects a truth-table specification to an expression and a circuit implementation. A conversion result is useful for circuit design, but it does not replace checking the connected circuit. The supplied recording shows both implementations in the same workspace, which allows their output probes to be compared as the inputs change. The PDF preserves selected stills; the original animation below retains the switching sequence. Its playback duration is not an electrical timing measurement. No native Multisim design file was supplied, so editable circuit connectivity cannot be inspected from this package alone.
+The Logic Converter is a virtual Multisim instrument, not a physical component. It ties a truth-table specification to an expression and a circuit implementation. The conversion is handy for getting a design started, but it doesn't substitute for checking the connected circuit, so I didn't treat it as the final word. My recording shows both implementations in the same workspace, so their output probes can be compared as the inputs change. The PDF keeps selected stills; the animation below keeps the switching sequence — its playback duration isn't an electrical timing measurement. I didn't keep a native Multisim design file for this one, so you can't inspect the editable connectivity from this page alone.
 
 ### Motion evidence
 

@@ -3,9 +3,13 @@ title: 'Bluebook Simulator'
 summary: "A practice-test app styled after College Board's Bluebook exam software. Someone authors a test as a small JSON file; the app runs it as a timed, sectioned exam with highlights, notes, math input and a calculator, then saves a result file for grading."
 date: 2026-08-23
 tech: ['JavaScript', 'Vite', 'KaTeX', 'MathLive', 'Cloudflare Pages']
-repo: 'https://github.com/connerglover/bluebook'
 demo: 'https://bluebook.connerglover.com'
-featured: true
+cover:
+  src: '/images/projects/bluebook/bluebook.png'
+  alt: 'The Bluebook practice-test start screen: a name field and a "Choose your test file" button, styled after College Board exam software'
+  width: 1600
+  height: 1000
+featured: false
 draft: false
 ---
 

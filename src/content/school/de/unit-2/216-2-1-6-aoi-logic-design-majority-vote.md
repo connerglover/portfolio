@@ -15,7 +15,7 @@ videos:
     description: 'Manual switch operation on the built circuit. No P/V/S/T switch mapping is given, so this recording does not establish a complete sixteen-row truth-table match. Playback time is not measured circuit timing.'
 ---
 
-The final two-input design needs more than one AND package because a three-input product must be built as two cascaded gates. Unused gates remain available in the second package. Shared input labels in the conceptual diagrams represent common electrical nets, not separate votes. The supplied TinkerCAD circuit uses HC-family devices, so its component evidence should remain distinct from the LS-family parts named in the activity. The recording files are retained separately because a PDF cannot preserve switch operation or LED changes.
+My two-input design needs more than one AND package, because a three-input product has to be built as two cascaded gates; the leftover gates sit unused in the second package. The shared input labels in the conceptual diagrams are common electrical nets, not separate votes. I built the TinkerCAD version with HC-family devices rather than the LS-family parts the activity names, so I've kept that build's evidence separate instead of pretending the part numbers match. The recordings live as their own files because a PDF can't preserve switch operation or the LEDs changing.
 
 ### Motion evidence
 

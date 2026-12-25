@@ -15,7 +15,7 @@ videos:
     description: 'The built circuit operated with its input switches. The recording is unlabeled, so no LED-to-output mapping, timing, current or voltage is taken from it.'
 ---
 
-The original Multisim animation and the breadboard video preserve changes that the presentation PDF cannot show. The Multisim recording places the original AOI circuits beside the NAND-only and NOR-only versions, so their indicators can be compared during the same playback. The TinkerCAD images document the two wiring layouts; their blank supply displays do not establish an active test state. The physical recording shows the built circuit and input-switch operation. Conner confirmed that all teacher-required work was finished and working.
+The Multisim animation and the breadboard video catch changes the presentation PDF can't. I laid the original AOI circuits next to the NAND-only and NOR-only versions in the Multisim recording so their indicators can be compared in the same playback. The TinkerCAD images show the two wiring layouts, but their supply displays are blank, so I'm not claiming they capture an active test. The physical recording shows the built circuit and me operating its input switches. All of the teacher-required work was finished and working.
 
 ### Motion evidence
 

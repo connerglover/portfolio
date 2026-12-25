@@ -15,9 +15,9 @@ videos:
     description: 'Manual switch operation on the built circuit. Correct physical operation was confirmed by the teacher. Playback time is not measured circuit timing.'
 ---
 
-The same F1 logic function was implemented in Multisim, TinkerCAD and a physical breadboard. A different gate arrangement can still be correct when it produces the required logic function. The Multisim design uses an equivalent two-branch arrangement rather than a direct copy of the worksheet’s three product terms.
+I implemented the same F1 logic function three ways — in Multisim, in TinkerCAD and on a physical breadboard. A different gate arrangement is still correct as long as it produces the required function, and my Multisim design uses an equivalent two-branch arrangement rather than copying the worksheet’s three product terms directly.
 
-The component labels describe the actual tools used: the procedure names 74LS parts, while the TinkerCAD screenshot uses 74HC packages. The physical photographs document the separate breadboard assembly without assigning unreadable IC markings. Conner reports that the teacher reviewed the work and confirmed that all three implementations were completed correctly. No notebook artifact was required for this activity, according to Conner.
+The component labels match what I actually used: the procedure calls for 74LS parts, but the TinkerCAD screenshot uses 74HC packages, and I've left the physical photos as-is rather than guess at IC markings I can't read. My teacher reviewed the work and confirmed all three implementations were done correctly. No notebook artifact was required for this activity.
 
 ### Motion evidence
 
